@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八度影视传媒_品牌影视制作公司_宣传片拍摄与短视频运营</title>
+<meta name="description" content="八度影视传媒专注品牌宣传片、企业形象片、短视频运营与活动纪实拍摄，提供从创意策划到成片交付的一站式影视制作服务，助力品牌高效传播。">
+<meta name="keywords" content="八度影视传媒,宣传片拍摄,企业形象片,短视频运营,影视制作公司">
+<meta name="author" content="八度影视传媒">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.badu-media.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="八度影视传媒_品牌影视制作公司_宣传片拍摄与短视频运营">
+<meta property="og:description" content="八度影视传媒提供品牌宣传片、企业形象片、短视频运营与活动纪实拍摄的一站式影视制作服务。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1d3a63;
+  --brand-2:#2f6fb3;
+  --brand-3:#4fa3d1;
+  --accent:#e2a04a;
+  --ink:#1b2430;
+  --ink-2:#45536a;
+  --line:#dfe6ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,58,99,.10);
+  --shadow-lg:0 18px 50px rgba(29,58,99,.16);
+  --maxw:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem);color:var(--brand)}
+h3{font-size:clamp(1.08rem,1.5vw,1.28rem);color:var(--ink)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(92%,var(--maxw));margin-inline:auto}
+.section{padding:clamp(2.4rem,5vw,4.5rem) 0}
+.section-alt{background:linear-gradient(180deg,#ffffff 0%,#eef4fb 100%)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin-bottom:.7rem;
+}
+.section-title{margin-bottom:.5rem}
+.section-lead{max-width:62ch;margin-bottom:2rem}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-3) 100%);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,111,179,.32);
+}
+.nav-toggle{
+  display:none;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;color:var(--brand);cursor:pointer;font-weight:600;
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  color:var(--ink);font-size:.95rem;font-weight:600;
+  padding:.45rem .7rem;border-radius:9px;transition:.2s;
+}
+.nav a:hover,a.nav-active{background:#eaf2fb;color:var(--brand);text-decoration:none}
+.nav a.nav-active{box-shadow:inset 0 -2px 0 var(--brand-2)}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);
+  color:#fff!important;padding:.55rem 1.05rem;border-radius:999px;font-weight:700;
+  box-shadow:0 8px 20px rgba(29,58,99,.25);
+}
+.header-cta:hover{filter:brightness(1.08);text-decoration:none}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;color:#eaf2fb;
+  background:
+    linear-gradient(115deg,rgba(16,32,55,.94) 0%,rgba(29,58,99,.86) 48%,rgba(47,111,179,.72) 100%),
+    radial-gradient(circle at 78% 22%,rgba(79,163,209,.55),transparent 55%),
+    #12233d;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(226,160,74,.22),transparent);
+  pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);
+  align-items:center;padding:clamp(2.6rem,6vw,5rem) 0;
+  position:relative;z-index:2;
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.9rem);
+  color:#fff;margin-bottom:.8rem;line-height:1.28;
+}
+.hero h1 span{color:var(--accent)}
+.hero p{color:#c6d8ec;font-size:clamp(.98rem,1.2vw,1.06rem);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#231705;box-shadow:0 10px 24px rgba(226,160,74,.35)}
+.btn-primary:hover{background:#f0b565;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#eaf2fb;border-color:rgba(234,242,251,.5)}
+.btn-ghost:hover{background:rgba(234,242,251,.12);text-decoration:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+  border-top:1px solid rgba(234,242,251,.22);padding-top:1.4rem;
+}
+.hero-stats dt{font-size:.82rem;color:#a9c1da;margin:0}
+.hero-stats dd{margin:0;font-size:clamp(1.2rem,2vw,1.6rem);font-weight:800;color:#fff}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:24px;overflow:hidden;border:1px solid rgba(234,242,251,.28);
+  box-shadow:0 26px 60px rgba(0,0,0,.4);
+  transform:rotate(1.1deg);
+}
+.hero-visual .frame img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:-1.1rem;
+  background:#fff;color:var(--brand);border-radius:14px;padding:.7rem 1rem;
+  font-size:.82rem;font-weight:700;box-shadow:var(--shadow-lg);
+  display:flex;align-items:center;gap:.5rem;max-width:82%;
+}
+.hero-badge i{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+
+/* ===== generic card grid ===== */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd4ea}
+.card .num{
+  font-size:.78rem;font-weight:800;color:var(--brand-2);
+  background:#e9f2fb;border-radius:8px;padding:.18rem .5rem;display:inline-block;margin-bottom:.7rem;
+}
+.card h3{margin-bottom:.45rem}
+.card p:last-child{margin-bottom:0;font-size:.94rem}
+
+/* ===== work filter ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.9rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip.is-active:hover{color:#fff}
+.work-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.work.hidden{display:none}
+.work-figure{position:relative;overflow:hidden}
+.work-figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.work:hover .work-figure img{transform:scale(1.05)}
+.work-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(16,32,55,.86);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;letter-spacing:.04em;
+}
+.work-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.work-body h3{font-size:1.02rem;margin-bottom:.4rem}
+.work-body p{font-size:.9rem;margin-bottom:.9rem;flex:1}
+.work-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#7a8898}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f2f6fb;border:1px solid var(--line);
+  color:var(--brand);font-size:.82rem;font-weight:700;border-radius:999px;padding:.3rem .7rem;cursor:pointer;transition:.2s;
+}
+.like-btn:hover{background:#e4eefb;border-color:var(--brand-3)}
+.like-btn.is-liked{background:#fff2e0;border-color:var(--accent);color:#a26212}
+.like-btn.is-liked .heart{transform:scale(1.2)}
+.heart{display:inline-block;transition:transform .2s}
+.empty-tip{
+  display:none;text-align:center;padding:2rem;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block}
+
+/* ===== process ===== */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  position:relative;box-shadow:var(--shadow);transition:transform .25s;
+}
+.step:hover{transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:#cbdcec;display:block;margin-bottom:.3rem;
+}
+.step h3{font-size:1rem;margin-bottom:.3rem}
+.step p{font-size:.9rem;margin:0}
+
+/* ===== news ===== */
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  padding:1.1rem 0;border-bottom:1px solid var(--line);
+}
+.news-item:last-child{border-bottom:none}
+.news-date{
+  background:#eaf2fb;color:var(--brand);border-radius:12px;padding:.5rem .75rem;
+  text-align:center;font-weight:800;font-size:.85rem;line-height:1.3;min-width:64px;
+}
+.news-date small{display:block;font-weight:600;font-size:.72rem;color:var(--brand-2)}
+.news-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.news-item p{margin:0;font-size:.92rem}
+
+/* ===== about / stats ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.about-media img{aspect-ratio:5/4;object-fit:cover}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.65rem}
+.check-list li{position:relative;padding-left:1.75rem;color:var(--ink-2);font-size:.95rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.2rem;height:1.2rem;border-radius:50%;background:#e4eefb;color:var(--brand);
+  display:grid;place-items:center;font-size:.72rem;font-weight:800;
+}
+.stat-band{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:linear-gradient(120deg,var(--brand) 0%,var(--brand-2) 100%);
+  border-radius:20px;padding:clamp(1.4rem,3vw,2.2rem);color:#fff;box-shadow:var(--shadow-lg);
+}
+.stat-band div{text-align:center}
+.stat-band strong{display:block;font-size:clamp(1.3rem,2.4vw,2rem);line-height:1.2}
+.stat-band span{font-size:.85rem;color:#c9dcf1}
+
+/* ===== faq ===== */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--brand);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q .icon{flex:0 0 auto;font-size:1.1rem;transition:transform .25s;color:var(--brand-2)}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.15rem;font-size:.93rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* ===== contact ===== */
+.contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.contact-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.field{display:block;margin-bottom:1rem}
+.field span{display:block;font-size:.86rem;font-weight:700;color:var(--ink);margin-bottom:.35rem}
+.field input,.field textarea{
+  width:100%;padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.94rem;background:#fbfdff;color:var(--ink);transition:.2s;
+}
+.field input:focus,.field textarea:focus{border-color:var(--brand-3);background:#fff;box-shadow:0 0 0 4px rgba(79,163,209,.15);outline:none}
+.contact-info dl{display:grid;gap:.9rem;margin:0}
+.contact-info dt{font-size:.8rem;letter-spacing:.08em;color:var(--brand-2);font-weight:700}
+.contact-info dd{margin:.15rem 0 0;font-size:.96rem;color:var(--ink)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#12233d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== footer ===== */
+.site-footer{background:#12233d;color:#c6d8ec;padding:clamp(2rem,4vw,3rem) 0 1rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c1da}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#c6d8ec}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(198,216,236,.18);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa9c4;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-inner{grid-template-columns:1fr;padding-top:2.2rem}
+  .hero-visual{order:-1}
+  .hero-visual .frame{transform:none}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 5%;
+    box-shadow:0 14px 30px rgba(29,58,99,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .header-cta{margin-top:.4rem;text-align:center}
+  .grid-3,.grid-2,.work-list,.contact-wrap,.about-grid{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr}
+  .stat-band{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .hero-badge{position:static;margin-top:1rem;max-width:none}
+}
+@media (max-width:420px){
+  .stat-band{grid-template-columns:1fr}
+  .hero-stats dd{font-size:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="八度影视传媒 首页">
+      <span class="logo-mark" aria-hidden="true">八度</span>
+      <span>八度影视传媒</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      ☰ 菜单
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#top" class="nav-active">首页</a>
+      <a href="#services">服务</a>
+      <a href="#works">作品</a>
+      <a href="#process">流程</a>
+      <a href="#about">关于</a>
+      <a href="#news">动态</a>
+      <a href="#faq">问答</a>
+      <a href="#contact" class="header-cta">项目咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">Brand Film · 影像内容全案</span>
+        <h1 id="hero-title">八度影视传媒，让<strong>品牌故事</strong><span>被看见、被记住</span></h1>
+        <p>八度影视传媒是一家专注品牌影像的内容制作机构，业务覆盖品牌宣传片、企业形象片、产品视觉、短视频运营与活动纪实。我们以创意策划为起点，以成片传播效果为标准，让每一条影像都服务于真实的企业目标。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看代表作品</a>
+          <a class="btn btn-ghost" href="#contact">预约创意沟通</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>累计交付项目</dt><dd>860+</dd></div>
+          <div><dt>合作企业客户</dt><dd>320家</dd></div>
+          <div><dt>团队从业年限</dt><dd>12年</dd></div>
+        </dl>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=80" alt="八度影视传媒摄影团队在片场使用摄影机进行宣传片拍摄">
+        </div>
+        <div class="hero-badge"><i aria-hidden="true"></i>全国16城可落地拍摄，48小时出创意提案</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section section-alt" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <span class="eyebrow">Services</span>
+      <h2 class="section-title" id="services-title">八度影视传媒的核心服务</h2>
+      <p class="section-lead">影像不是装饰，而是企业表达的一部分。我们按目标拆解内容形式，从三分钟的品牌叙事到十五秒的流量切片，用同一套视觉标准覆盖不同传播场景。</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>品牌宣传片制作</h3>
+          <p>围绕企业定位与业务优势构建叙事结构，完成脚本、分镜、拍摄与调色全流程。成片可用于官网首页、招商路演与展会循环播放，兼顾情绪与说服力。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>企业形象片与纪录片</h3>
+          <p>以真实人物与真实场景为素材基础，记录团队风貌、生产线工艺与研发细节，让外部观众在观看过程中理解一家企业的做事方式与价值取向。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>产品视觉与三维演示</h3>
+          <p>通过微距、棚拍、运动镜头与三维拆解动画，呈现产品结构与使用体验，帮助电商详情页、发布会与经销商培训获得一致且清晰的视觉表达。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>短视频内容运营</h3>
+          <p>按平台规则建立选题池与脚本模板，稳定输出可复用的内容资产。结合数据复盘调整节奏与话术，让账号在长期更新中形成辨识度。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>活动与会议纪实</h3>
+          <p>多机位记录发布会、年会、论坛与行业展会，当日完成素材归档，次日交付精华快剪，完整版留档用于内部传播与品牌资料沉淀。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>航拍与延时摄影</h3>
+          <p>为厂区、园区、城市项目提供高空视角与长时间跨度镜头，用大尺度画面交代地理格局与建设进度，增强观众的临场感与信任感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORKS ============ -->
+  <section class="section" id="works" aria-labelledby="works-title">
+    <div class="container">
+      <span class="eyebrow">Selected Works</span>
+      <h2 class="section-title" id="works-title">八度影视传媒近期作品</h2>
+      <p class="section-lead">以下项目均为八度影视传媒执行完成的影像内容，涵盖制造业、消费品牌、文旅与科技等方向。点击分类可筛选，点击爱心可标记你喜欢的作品。</p>
+
+      <div class="filters" role="group" aria-label="作品分类筛选">
+        <button class="chip is-active" data-filter="all" type="button">全部作品</button>
+        <button class="chip" data-filter="film" type="button">品牌宣传片</button>
+        <button class="chip" data-filter="short" type="button">短视频运营</button>
+        <button class="chip" data-filter="event" type="button">活动纪实</button>
+        <button class="chip" data-filter="aerial" type="button">航拍影像</button>
+      </div>
+
+      <div class="work-list" id="workList">
+        <article class="work" data-cat="film">
+          <figure class="work-figure">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80" alt="八度影视传媒为智能制造企业拍摄品牌宣传片的片场画面">
+            <span class="work-tag">品牌宣传片</span>
+          </figure>
+          <div class="work-body">
+            <h3>智造三十年 · 企业形象片</h3>
+            <p>以三位一线工程师的日常切入，呈现精密加工工艺与质量控制体系，成片用于厂区展厅与海外招商路演。</p>
+            <div class="work-meta">
+              <span>3分40秒 · 4K</span>
+              <button class="like-btn" type="button" data-likes="126"><span class="heart" aria-hidden="true">♥</span><span class="count">126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="short">
+          <figure class="work-figure">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=80" alt="八度影视传媒短视频运营团队在棚内布光拍摄产品短视频">
+            <span class="work-tag">短视频运营</span>
+          </figure>
+          <div class="work-body">
+            <h3>新品上市 · 30条内容切片</h3>
+            <p>围绕单个新品拆解十五个使用场景，形成三十条竖版内容资产，三个月内完成从选题到投放的数据闭环。</p>
+            <div class="work-meta">
+              <span>30条 · 竖版</span>
+              <button class="like-btn" type="button" data-likes="204"><span class="heart" aria-hidden="true">♥</span><span class="count">204</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="event">
+          <figure class="work-figure">
+            <img src="https://images.unsplash.com/photo-1470229722913-7ea0d0d4c8f7?auto=format&fit=crop&w=900&q=80" alt="八度影视传媒在行业发布会上进行多机位活动纪实拍摄">
+            <span class="work-tag">活动纪实</span>
+          </figure>
+          <div class="work-body">
+            <h3>行业峰会 · 多机位纪实</h3>
+            <p>六机位覆盖主论坛与分论坛，当日完成素材归档与精华快剪，次日上午交付可直接发布的传播版本。</p>
+            <div class="work-meta">
+              <span>6机位 · 当日交付</span>
+              <button class="like-btn" type="button" data-likes="88"><span class="heart" aria-hidden="true">♥</span><span class="count">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="aerial">
+          <figure class="work-figure">
+            <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=900&q=80" alt="八度影视传媒使用无人机拍摄园区航拍与延时影像">
+            <span class="work-tag">航拍影像</span>
+          </figure>
+          <div class="work-body">
+            <h3>城市新区 · 航拍延时</h3>
+            <p>跨季拍摄同一机位延时素材，用时间跨度交代建设进度，为招商宣传与城市形象展示提供大尺度画面。</p>
+            <div class="work-meta">
+              <span>跨季 · 延时摄影</span>
+              <button class="like-btn" type="button" data-likes="157"><span class="heart" aria-hidden="true">♥</span><span class="count">157</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="film">
+          <figure class="work-figure">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="八度影视传媒拍摄消费品牌主题宣传片时的镜头与灯光设备">
+            <span class="work-tag">品牌宣传片</span>
+          </figure>
+          <div class="work-body">
+            <h3>国货护肤 · 品牌主题片</h3>
+            <p>以原料产地与研发实验室为叙事双线，用冷暖对比的影像语言建立专业感，作为全年品牌主视觉素材。</p>
+            <div class="work-meta">
+              <span>2分10秒 · 4K</span>
+              <button class="like-btn" type="button" data-likes="176"><span class="heart" aria-hidden="true">♥</span><span class="count">176</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="short">
+          <figure class="work-figure">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="八度影视传媒短视频拍摄使用相机与稳定器进行移动镜头拍摄">
+            <span class="work-tag">短视频运营</span>
+          </figure>
+          <div class="work-body">
+            <h3>餐饮连锁 · 门店内容矩阵</h3>
+            <p>提炼门店出餐流程与招牌动作，形成统一的拍摄模板，帮助跨区域门店快速复制可用的短视频素材。</p>
+            <div class="work-meta">
+              <span>12家门店 · 模板化</span>
+              <button class="like-btn" type="button" data-likes="93"><span class="heart" aria-hidden="true">♥</span><span class="count">93</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂无作品，请切换其他分类查看。</p>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section section-alt" id="process" aria-labelledby="process-title">
+    <div class="container">
+      <span class="eyebrow">Workflow</span>
+      <h2 class="section-title" id="process-title">八度影视传媒的四步制作流程</h2>
+      <p class="section-lead">稳定的流程决定了成片质量的上限。我们把影视制作拆成四个可确认、可追踪的环节，每个环节都有明确的交付物与确认节点，避免临期返工。</p>
+      <div class="process">
+        <article class="step">
+          <h3>需求沟通与创意提案</h3>
+          <p>先听清业务目标与使用场景，再输出创意方向、参考片与预算框架。我们会在提案阶段明确片长、语言版本与交付规格，减少后续理解偏差。</p>
+        </article>
+        <article class="step">
+          <h3>脚本分镜与前期筹备</h3>
+          <p>完成文字脚本、分镜脚本、拍摄通告与场地勘景。人物访谈对象、设备清单与拍摄日程提前确认，确保现场执行按分钟推进。</p>
+        </article>
+        <article class="step">
+          <h3>现场拍摄与素材管理</h3>
+          <p>导演、摄影、灯光、录音与制片分工协作，重要场景提供双备份记录。当天素材完成命名、归类与初筛，为后期争取时间。</p>
+        </article>
+        <article class="step">
+          <h3>后期剪辑与交付验收</h3>
+          <p>剪辑、调色、字幕、配乐与混音同步推进，提供两轮修改机会。按平台规范导出不同比例版本，并附素材与工程文件存档说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <span class="eyebrow">About</span>
+      <h2 class="section-title" id="about-title">关于八度影视传媒</h2>
+      <div class="about-grid">
+        <div>
+          <p>八度影视传媒成立于内容需求快速变化的年代，团队成员来自广告、纪录片与新媒体运营三个方向。我们相信优秀的影像需要两种能力同时在线：一是把复杂业务讲清楚的结构能力，二是把画面做得耐看的审美能力。</p>
+          <p>在八度影视传媒，每一个项目都会先回答三个问题：这条片子给谁看、看完希望对方做什么、用什么细节支撑可信度。围绕这三个问题，我们组织脚本、场景与镜头，而不是先堆设备再想内容。</p>
+          <p>我们服务过制造业、消费品牌、文旅景区、教育与科技类客户，既做过需要三个月打磨的品牌形象片，也做过一周内上线的活动快剪。不同的周期与预算下，八度影视传媒坚持同样的交付底线：不糊弄、不失控、不拖期。</p>
+          <ul class="check-list">
+            <li>创意、拍摄、后期由同一团队负责，沟通链路短</li>
+            <li>支持横版、竖版、方版多规格同步交付</li>
+            <li>提供可复用的脚本模板与视觉规范文件</li>
+            <li>成片素材按项目归档，后续二创随时调用</li>
+          </ul>
+        </div>
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=80" alt="八度影视传媒后期团队在剪辑室核对宣传片成片画面">
+        </div>
+      </div>
+      <div class="stat-band" style="margin-top:2.4rem">
+        <div><strong>860+</strong><span>交付项目</span></div>
+        <div><strong>320</strong><span>合作企业</span></div>
+        <div><strong>16</strong><span>落地城市</span></div>
+        <div><strong>98%</strong><span>按期交付率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWS ============ -->
+  <section class="section section-alt" id="news" aria-labelledby="news-title">
+    <div class="container">
+      <span class="eyebrow">Insights</span>
+      <h2 class="section-title" id="news-title">八度影视传媒动态与观点</h2>
+      <p class="section-lead">我们把一线项目中的经验整理成短文，供正在筹备影像内容的市场负责人参考。</p>
+      <div>
+        <article class="news-item">
+          <div class="news-date">11<small>2026-11</small></div>
+          <div>
+            <h3>宣传片预算怎么分配：拍摄、后期与创意的比例建议</h3>
+            <p>不少企业习惯把预算集中到现场拍摄，却忽略了脚本与后期的价值。以企业形象片为例，创意与脚本约占两成，现场拍摄约五成，后期约占三成，是较为平衡的分配方式。八度影视传媒建议在提案阶段就锁定分配结构，避免中途反复调整。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">02<small>2026-10</small></div>
+          <div>
+            <h3>短视频运营的三个误区：数量堆叠并不能带来信任</h3>
+            <p>更新频率是基础，但内容结构才是差异所在。第一条讲清身份，第二条展示具体做法，第三条提供可验证的结果，这样的组合比单纯追求条数更容易建立信任。八度影视传媒在内容规划中会先搭好结构模板，再逐条填充选题。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">18<small>2026-09</small></div>
+          <div>
+            <h3>活动纪实如何做到次日交付：现场素材管理的关键动作</h3>
+            <p>多机位拍摄最怕的是素材混乱。我们在现场就完成卡号、机位与时间码登记，并由专人负责当日初筛，使后期能够在事件热度未散时快速给出精华版本，这也是八度影视传媒活动纪实服务效率较高的重要原因。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">07<small>2026-08</small></div>
+          <div>
+            <h3>航拍延时之外：大尺度镜头如何服务品牌叙事</h3>
+            <p>航拍画面的价值不只是好看，更在于交代空间关系。厂区规模、园区布局、物流通道，这些信息用地面镜头很难一次说清，而一个匀速上升的运镜就能完成。八度影视传媒通常把航拍置于叙事的中段，用来承接宏观与细节的转换。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="section-title" id="faq-title">常见问题</h2>
+      <p class="section-lead">以下是客户在咨询八度影视传媒时最常问到的几个问题，点击即可展开查看。</p>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一条品牌宣传片通常需要多长时间？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">从创意确认到成片交付，常规周期为四到六周。其中创意与脚本约一周，前期筹备约一周，拍摄两到三天，后期剪辑与调色约两到三周。若涉及跨城市取景或三维动画，周期会相应延长，我们会在提案中给出明确排期。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短视频运营是只负责拍摄，还是包含选题与投放？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">八度影视传媒提供从选题策划、脚本撰写、拍摄制作到数据复盘的一体化服务。投放账户操作可由客户团队执行，我们提供内容侧的优化建议与数据解读，双方按周对齐节奏。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄需要企业配合准备哪些东西？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">主要是三方面：一是场地与设备使用许可，包括车间、展厅或实验室的拍摄时间；二是出镜人员的选择与沟通，我们会提前提供采访提纲；三是品牌视觉资料，如标准色、标志文件与既有宣传语，确保画面风格统一。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片修改次数有限制吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">标准交付包含两轮修改。第一轮针对结构与时长调整，第二轮针对画面、字幕与配乐细节。若在脚本确认后追加新的创意方向，我们会评估工作量并提供补充方案，费用与周期提前告知。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">素材归谁所有，后续还能二次使用吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">项目成片与原始素材的使用权在合同约定范围内归客户所有。八度影视传媒会按项目归档并保留备份，客户后续如需切条、重剪或做多语言版本，可直接调用已有素材，无需重新拍摄。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h2 class="section-title" id="contact-title">预约八度影视传媒创意沟通</h2>
+      <p class="section-lead">告诉我们你的行业、使用场景与大致时间安排，八度影视传媒的制片顾问会在一个工作日内回复可行性判断与初步方案。</p>
+      <div class="contact-wrap">
+        <form class="contact-card" id="contactForm" novalidate>
+          <label class="field"><span>企业或品牌名称</span>
+            <input type="text" name="company" placeholder="例如：某某智能科技" autocomplete="organization" required>
+          </label>
+          <label class="field"><span>联系人及联系方式</span>
+            <input type="text" name="contact" placeholder="姓名 + 手机或邮箱" autocomplete="name" required>
+          </label>
+          <label class="field"><span>项目需求简述</span>
+            <textarea name="message" rows="4" placeholder="例如：需要一条三分钟的企业形象片，用于十月底的招商路演"></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p id="formMsg" role="status" style="margin:.8rem 0 0;font-size:.88rem;color:var(--brand);"></p>
+        </form>
+        <div class="contact-card contact-info">
+          <h3>沟通方式</h3>
+          <dl>
+            <div><dt>业务邮箱</dt><dd><a href="mailto:hello@badu-media.example">hello@badu-media.example</a></dd></div>
+            <div><dt>顾问热线</dt><dd>400-800-8088（工作日 9:00–19:00）</dd></div>
+            <div><dt>办公地址</dt><dd>创意园区 B 座 5 层 · 八度影视传媒制作中心</dd></div>
+            <div><dt>可拍摄城市</dt><dd>北京、上海、广州、深圳、杭州、成都、西安等 16 城</dd></div>
+            <div><dt>回复时效</dt><dd>一个工作日内反馈，紧急项目可电话加急</dd></div>
+          </dl>
+          <p style="margin-top:1.2rem;font-size:.9rem">无论是品牌宣传片、企业形象片还是短视频运营，八度影视传媒都愿意先听清问题，再谈方案与预算。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>八度影视传媒</h3>
+        <p>专注品牌影像的内容制作机构，覆盖创意策划、现场拍摄、后期制作与短视频运营，让每一条影像都服务真实的企业目标。</p>
+      </div>
+      <div>
+        <h3>服务方向</h3>
+        <ul>
+          <li><a href="#services">品牌宣传片制作</a></li>
+          <li><a href="#services">企业形象片与纪录片</a></li>
+          <li><a href="#services">短视频内容运营</a></li>
+          <li><a href="#services">活动与会议纪实</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="mailto:hello@badu-media.example">hello@badu-media.example</a></li>
+          <li><a href="#contact">预约项目咨询</a></li>
+          <li>创意园区 B 座 5 层</li>
+          <li>工作日 9:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 八度影视传媒（八度影视传媒品牌事业部）</span>
+      <span>品牌宣传片 · 企业形象片 · 短视频运营 · 八度影视传媒</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.innerHTML = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.innerHTML = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 滚动高亮导航 ---------- */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  });
+  function updateActive(){
+    var pos = window.scrollY + 120, current = null;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('nav-active', i === current);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* ---------- 作品分类筛选 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workList .work'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      var f = chip.dataset.filter, shown = 0;
+      works.forEach(function(w){
+        var ok = (f === 'all' || w.dataset.cat === f);
+        w.classList.toggle('hidden', !ok);
+        if(ok) shown++;
+      });
+      emptyTip.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* ---------- 点赞状态切换 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(btn.dataset.likes, 10);
+      var liked = btn.classList.toggle('is-liked');
+      countEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已加入喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠（手风琴） ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 表单前端反馈 ---------- */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var company = form.company.value.trim();
+    var contact = form.contact.value.trim();
+    if(!company || !contact){
+      formMsg.textContent = '请填写企业名称与联系方式，方便八度影视传媒顾问与您对接。';
+      formMsg.style.color = '#b4571f';
+      return;
+    }
+    formMsg.style.color = 'var(--brand)';
+    formMsg.textContent = '需求已收到，八度影视传媒制片顾问将在一个工作日内联系您。';
+    showToast('提交成功，感谢您的咨询');
+    form.reset();
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.badu-media.example/#org",
+      "name": "八度影视传媒",
+      "alternateName": "八度影视传媒制作中心",
+      "url": "https://www.badu-media.example/",
+      "description": "八度影视传媒是一家专注品牌影像的内容制作机构，提供品牌宣传片、企业形象片、短视频运营、活动纪实与航拍影像服务。",
+      "areaServed": "中国",
+      "email": "hello@badu-media.example",
+      "telephone": "400-800-8088",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "创意园区B座5层",
+        "addressCountry": "CN"
+      },
+      "sameAs": [
+        "https://www.badu-media.example/about"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.badu-media.example/#website",
+      "url": "https://www.badu-media.example/",
+      "name": "八度影视传媒官方网站",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://www.badu-media.example/#org"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "一条品牌宣传片通常需要多长时间？",
+          "acceptedAnswer": {"@type": "Answer", "text": "常规周期为四到六周，包含创意脚本、前期筹备、拍摄与后期制作；涉及跨城市取景或三维动画时周期相应延长。"}
+        },
+        {
+          "@type": "Question",
+          "name": "短视频运营是只负责拍摄，还是包含选题与投放？",
+          "acceptedAnswer": {"@type": "Answer", "text": "八度影视传媒提供从选题策划、脚本撰写、拍摄制作到数据复盘的一体化服务，投放账户可由客户团队执行。"}
+        },
+        {
+          "@type": "Question",
+          "name": "成片修改次数有限制吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "标准交付包含两轮修改，第一轮调整结构与时长，第二轮调整画面、字幕与配乐细节，追加创意方向需另行评估。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
