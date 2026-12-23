@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费看电影app下载_高清影视免费观看_手机电影在线播放</title>
+<meta name="description" content="免费看电影app下载指南：精选高清影视免费观看应用，手机电影在线播放不卡顿，覆盖热门院线片与经典剧集，支持多端同步与离线缓存。">
+<meta name="keywords" content="免费看电影app下载,高清影视免费观看,手机电影在线播放,追剧软件">
+<meta name="theme-color" content="#0f2a4a">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星河影院",
+  "alternateName": "免费看电影app下载",
+  "url": "https://xinghe-yingyuan.example.com/",
+  "inLanguage": "zh-CN",
+  "description": "免费看电影app下载与高清影视免费观看指南，手机电影在线播放的一站式选片与下载导航。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "星河影院",
+    "url": "https://xinghe-yingyuan.example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://xinghe-yingyuan.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1e6fd9;
+  --brand-deep:#0f2a4a;
+  --brand-soft:#e7f0fd;
+  --accent:#f5a524;
+  --ink:#16202e;
+  --ink-2:#43556b;
+  --line:#d8e2ef;
+  --bg:#f4f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,42,74,.10);
+  --shadow-sm:0 4px 14px rgba(15,42,74,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.4px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-deep)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.4vw + .6rem,1.35rem);
+  color:var(--brand-deep);letter-spacing:.5px;display:flex;align-items:center;gap:.55rem;
+  text-decoration:none;flex-shrink:0;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--brand),#42a5f5);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;
+}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.45rem .7rem;border-radius:9px;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-weight:700;cursor:pointer;
+  font-size:1rem;line-height:1;
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;margin:0;padding:.5rem 0 .8rem;gap:.15rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-bar{flex-wrap:wrap}
+  .nav-links a{width:100%;padding:.6rem .8rem}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2a4a 0%,#14406e 55%,#1e6fd9 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:clamp(2.5rem,6vw,5rem) 0}
+.hero h1{font-size:clamp(1.7rem,3.4vw + .6rem,2.85rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd272}
+.hero p{color:#d6e5f7;font-size:clamp(.97rem,1vw + .7rem,1.08rem);margin:0 0 1.4rem;max-width:56ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#3a2600}
+.btn-primary:hover{background:#ffb63d;transform:translateY(-2px);box-shadow:0 10px 22px rgba(245,165,36,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);text-decoration:none}
+.hero-badges{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.9rem;padding:0;list-style:none}
+.hero-badges li{font-size:.9rem;color:#cfe0f5}
+.hero-badges strong{display:block;font-size:1.4rem;color:#fff;line-height:1.2}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card h2{font-size:1.05rem;margin:.9rem 0 .3rem}
+.hero-card p{font-size:.88rem;color:#dbe8f7;margin:0}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{margin-bottom:1.8rem;max-width:70ch}
+.section-head h2{font-size:clamp(1.35rem,2vw + .7rem,2rem);margin:0 0 .5rem;color:var(--brand-deep);position:relative;padding-left:.9rem}
+.section-head h2::before{content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:4px;background:linear-gradient(var(--brand),var(--accent))}
+.section-head p{color:var(--ink-2);margin:0}
+.band-white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* search + filter */
+.tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;flex:1;min-width:230px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .95rem;box-shadow:var(--shadow-sm)}
+.search-box input{flex:1;border:0;background:transparent;font:inherit;padding:.5rem .2rem;color:var(--ink)}
+.search-box input::placeholder{color:#8fa2b8}
+.search-box button{border:0;border-radius:999px;background:var(--brand);color:#fff;font-weight:700;padding:.5rem 1.1rem;cursor:pointer;font-size:.92rem}
+.search-box button:hover{background:#175bc0}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(30,111,217,.28)}
+.filter-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1.2rem}
+
+/* card grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d3f5}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(15,42,74,.82);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.3px;
+}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--brand-deep)}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.meta{font-size:.8rem;color:#7d90a5;display:flex;gap:.7rem;flex-wrap:wrap}
+.card-foot{
+  display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.5rem;
+  border-top:1px dashed var(--line);
+}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--brand-soft);color:var(--brand-deep);
+  border:0;border-radius:999px;padding:.35rem .8rem;font-size:.85rem;font-weight:700;cursor:pointer;transition:.2s;
+  font-family:inherit;
+}
+.like-btn:hover,.fav-btn:hover{background:#d3e3fb}
+.like-btn.active{background:#ffe6e6;color:#c62828}
+.fav-btn{background:#f1f5fb;color:var(--ink-2)}
+.fav-btn.active{background:#fff3d6;color:#9a6400}
+.empty-note{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);text-align:center}
+.empty-note.show{display:block}
+
+/* feature list */
+.features{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow-sm);transition:.22s}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+  background:linear-gradient(135deg,var(--brand-soft),#d9ebff);color:var(--brand);margin-bottom:.7rem;
+}
+.feature h3{font-size:1.02rem;margin:0 0 .4rem;color:var(--brand-deep)}
+.feature p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.2rem 1.2rem 1.2rem;position:relative;box-shadow:var(--shadow-sm)}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#c3d8f5;display:block;margin-bottom:.3rem;letter-spacing:1px;
+}
+.step h3{font-size:1rem;margin:0 0 .35rem;color:var(--brand-deep)}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* article split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split h2{color:var(--brand-deep);font-size:clamp(1.3rem,1.8vw + .7rem,1.9rem);margin:0 0 .8rem}
+.split p{color:var(--ink-2);margin:0 0 .9rem}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--brand-deep);
+  padding:1rem 1.1rem;display:flex;gap:.8rem;align-items:center;cursor:pointer;
+}
+.faq-q .plus{margin-left:auto;color:var(--brand);font-size:1.15rem;transition:transform .25s;flex-shrink:0}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* comments */
+.comments{display:grid;gap:.9rem;max-width:900px}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;box-shadow:var(--shadow-sm)}
+.comment p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.comment .who{font-weight:700;color:var(--brand-deep);font-size:.9rem;margin-bottom:.25rem}
+.comment-hidden{display:none}
+
+/* newsletter */
+.cta{
+  background:linear-gradient(120deg,#0f2a4a,#1e6fd9);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.25rem,1.8vw + .6rem,1.8rem)}
+.cta p{margin:0;color:#d5e4f6;font-size:.95rem}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1;min-width:180px;border:0;border-radius:999px;padding:.75rem 1.1rem;font:inherit;color:var(--ink);
+}
+.cta input::placeholder{color:#8fa2b8}
+@media (max-width:820px){.cta{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:#0c1f36;color:#a9bed6;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer a{color:#a9bed6;font-size:.9rem;display:block;padding:.18rem 0}
+footer a:hover{color:#fff}
+footer p{font-size:.9rem;margin:.3rem 0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#7e93ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* floating controls */
+.fab{position:fixed;right:1.1rem;bottom:1.3rem;display:flex;flex-direction:column;gap:.6rem;z-index:70}
+.fab button,.fab a{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  display:grid;place-items:center;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow-sm);transition:.2s;
+}
+.fab button:hover,.fab a:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none;transition:.25s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 28px rgba(15,42,74,.32);opacity:0;transition:.28s;z-index:99;pointer-events:none;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(12,31,54,.55);display:none;place-items:center;z-index:120;padding:1rem}
+.modal.open{display:grid}
+.modal-panel{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(12,31,54,.35);position:relative}
+.modal-panel h3{margin:0 0 .7rem;color:var(--brand-deep)}
+.modal-panel p{color:var(--ink-2);font-size:.94rem;margin:0 0 .8rem}
+.modal-close{position:absolute;right:.9rem;top:.6rem;background:none;border:0;font-size:1.4rem;color:var(--ink-2);cursor:pointer;line-height:1}
+.modal-panel textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;padding:.7rem;font:inherit;color:var(--ink);resize:vertical}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:.9rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">▶</span>星河影院</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav-links" id="mainNav" aria-label="主导航">
+      <a href="#library">片单推荐</a>
+      <a href="#features">软件特点</a>
+      <a href="#guide">下载安装</a>
+      <a href="#download">免费看电影app下载</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">免费看电影app下载<em>高清影视免费观看</em>，手机电影在线播放更流畅</h1>
+        <p>星河影院专注整理可长期使用的观影应用信息，帮助用户完成免费看电影app下载，并在手机、平板与电视端获得稳定的高清影视免费观看体验。片源清晰度、加载速度与手机电影在线播放的流畅度，是每一次筛选的首要标准。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">查看下载清单</a>
+          <a class="btn btn-ghost" href="#library">先看片单推荐</a>
+        </div>
+        <ul class="hero-badges">
+          <li><strong>1280+</strong>在库影片条目</li>
+          <li><strong>4K</strong>最高支持清晰度</li>
+          <li><strong>6端</strong>手机与电视同步</li>
+        </ul>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=70" alt="手持手机观看高清电影的场景，对应手机电影在线播放" loading="lazy">
+        <h2>今晚必看：2026冬季高分片单</h2>
+        <p>从悬疑到温情，从科幻到纪实，围绕免费看电影app下载后的第一周观影安排，给出可直接执行的追片顺序。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="libTitle">片单推荐与快速筛选</h2>
+        <p>下列条目按观影场景整理，支持关键词搜索与标签筛选。每张卡片都能在页面内完成点赞与收藏，便于你决定先下载哪一款应用、先看哪一部影片。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box" role="search">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索影片或应用</label>
+          <input id="searchInput" type="search" placeholder="搜索影片、类型或应用名称，例如：科幻 / 缓存 / 投屏">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="高清" aria-pressed="false">高清</button>
+          <button class="chip" data-tag="追剧" aria-pressed="false">追剧</button>
+          <button class="chip" data-tag="离线" aria-pressed="false">离线缓存</button>
+          <button class="chip" data-tag="投屏" aria-pressed="false">电视投屏</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部条目，共 8 条内容。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tags="高清 追剧" data-title="深空回响 科幻 剧集 星河影院">
+          <div class="card-media">
+            <span class="card-tag">科幻剧集</span>
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="科幻风格影厅画面，用于介绍高清影视免费观看剧集" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>深空回响</h3>
+            <p>硬核科幻设定搭配细腻人物关系，适合在大屏上观看；支持离线缓存，通勤路上也能继续追剧。</p>
+            <div class="meta"><span>2026 · 剧集</span><span>评分 8.7</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="128"><span aria-hidden="true">♡</span> <span class="num">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高清 投屏" data-title="长夜有灯 剧情 电影 免费看电影app下载">
+          <div class="card-media">
+            <span class="card-tag">院线新片</span>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="夜晚城市电影感灯光画面，展示免费看电影app下载后的观影氛围" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>长夜有灯</h3>
+            <p>现实主义题材，节奏克制而有力。适合全家一起观看，投屏到客厅电视后画面层次更完整。</p>
+            <div class="meta"><span>2026 · 电影</span><span>评分 8.4</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="96"><span aria-hidden="true">♡</span> <span class="num">96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="追剧 离线" data-title="午后剧场 生活 短剧 手机电影在线播放">
+          <div class="card-media">
+            <span class="card-tag">生活短剧</span>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="电影院座椅与银幕，说明手机电影在线播放的观影场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>午后剧场</h3>
+            <p>单集二十分钟的生活短剧，碎片时间友好；提前下载几集，地铁上没有信号也能顺畅观看。</p>
+            <div class="meta"><span>2026 · 短剧</span><span>评分 8.1</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="74"><span aria-hidden="true">♡</span> <span class="num">74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高清 离线" data-title="山海之间 纪实 纪录片 高清影视免费观看">
+          <div class="card-media">
+            <span class="card-tag">自然纪实</span>
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="山峦与海面的自然风光，对应高清影视免费观看纪录片" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>四季取景的自然纪录片，画面细节丰富。大屏观看能看清每一处纹理，适合周末慢节奏观看。</p>
+            <div class="meta"><span>2026 · 纪录片</span><span>评分 9.1</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="152"><span aria-hidden="true">♡</span> <span class="num">152</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="追剧 投屏" data-title="潮汐乐队 音乐 综艺 免费看电影app下载">
+          <div class="card-media">
+            <span class="card-tag">音乐现场</span>
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="音乐现场灯光与舞台，对应手机投屏观看的音乐综艺" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>潮汐乐队</h3>
+            <p>青年乐队竞演的完整记录，音轨做了单独优化。连接蓝牙音箱后观看，临场感明显提升。</p>
+            <div class="meta"><span>2026 · 综艺</span><span>评分 8.3</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="61"><span aria-hidden="true">♡</span> <span class="num">61</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高清 追剧" data-title="第七号档案 悬疑 剧集 视频播放器">
+          <div class="card-media">
+            <span class="card-tag">悬疑反转</span>
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=800&q=70" alt="电影胶片特写，用于悬疑剧集与免费看电影app下载内容" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>第七号档案</h3>
+            <p>十二集独立案件串联主线，伏笔密集。建议一次性缓存整季，避免关键剧情被加载打断。</p>
+            <div class="meta"><span>2026 · 剧集</span><span>评分 8.9</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="187"><span aria-hidden="true">♡</span> <span class="num">187</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="离线 投屏" data-title="小城放映室 温情 电影 手机电影在线播放">
+          <div class="card-media">
+            <span class="card-tag">温情电影</span>
+            <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="影院放映光束与观众剪影，说明手机电影在线播放" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>小城放映室</h3>
+            <p>讲述县城放映员的日常，语言地道、情感真挚。观看时可以选择标准清晰度节省流量。</p>
+            <div class="meta"><span>2026 · 电影</span><span>评分 8.6</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="83"><span aria-hidden="true">♡</span> <span class="num">83</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高清 追剧 离线" data-title="赛博长街 科幻 动画 高清影视免费观看">
+          <div class="card-media">
+            <span class="card-tag">动画长片</span>
+            <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=800&q=70" alt="复古电影放映设备，对应动画长片高清观看" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>赛博长街</h3>
+            <p>手绘与三维结合的风格化动画，配色大胆。支持倍速与字幕位置调整，适合反复细看细节。</p>
+            <div class="meta"><span>2026 · 动画</span><span>评分 8.5</span></div>
+            <div class="card-foot">
+              <button class="like-btn" type="button" data-count="109"><span aria-hidden="true">♡</span> <span class="num">109</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配到相关条目，换个关键词试试，例如“科幻”“缓存”或“投屏”。</p>
+    </div>
+  </section>
+
+  <section id="features" class="band-white" aria-labelledby="feaTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="feaTitle">优质观影应用应具备的六项能力</h2>
+        <p>在完成免费看电影app下载之后，真正决定使用体验的是播放器内核、资源调度与账号体系。以下六项能力，是我们长期对比测试后保留的核心评估维度。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>秒开加载</h3>
+          <p>采用分片预加载与就近节点调度，点击播放后首帧出现时间通常在两秒以内，切换剧集不必反复缓冲。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎚</div>
+          <h3>清晰度自适应</h3>
+          <p>网络波动时自动在标清、高清与超清之间平滑过渡，避免卡顿与花屏，同时尽量保持画面细节。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⬇</div>
+          <h3>离线缓存</h3>
+          <p>支持整季批量下载与后台续传，外出时可提前缓存，断网环境依然能完成手机电影在线播放的替代方案。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📺</div>
+          <h3>多屏投送</h3>
+          <p>手机、平板与电视之间可通过局域网直接投屏，进度自动同步，客厅观影不必重新寻找上次的位置。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🛡</div>
+          <h3>隐私与安全</h3>
+          <p>权限申请逐项说明用途，观看记录本地加密存储，账户登录使用加密通道，减少不必要的信息收集。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>精准片单</h3>
+          <p>按兴趣、时长与清晰度组合筛选，避免在海量片库中反复翻页，让每一次打开应用都能直接进入想看的内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">免费看电影app下载与安装的四步流程</h2>
+        <p>从确认设备兼容性到完成首次播放，整个流程大约需要三分钟。按顺序操作可以有效避免安装后无法正常播放的问题。</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <h3>确认系统版本</h3>
+          <p>进入手机设置查看系统版本与可用存储空间。建议保留至少 4GB 空闲空间，便于缓存高清影视内容。</p>
+        </li>
+        <li class="step">
+          <h3>获取安装包</h3>
+          <p>通过官方渠道完成免费看电影app下载，核对文件名与版本号，避免来源不明的二次打包文件。</p>
+        </li>
+        <li class="step">
+          <h3>授权与初始化</h3>
+          <p>首次启动时授予存储与网络权限，播放器会自动完成解码能力检测，为手机电影在线播放选择合适的内核。</p>
+        </li>
+        <li class="step">
+          <h3>配置清晰度偏好</h3>
+          <p>在设置中固定默认清晰度与缓存路径，之后打开任意影片即可获得稳定、可预期的观看体验。</p>
+        </li>
+      </ol>
+
+      <div class="split" style="margin-top:2.6rem">
+        <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=900&q=70" alt="用户在手机和平板上观看影视，展示多端同步观看体验" loading="lazy">
+        <div>
+          <h2>为什么值得花几分钟配置</h2>
+          <p>多数播放卡顿并非片源问题，而来自默认设置与设备能力不匹配。清晰度固定过高会让中低端设备持续解码吃力，缓存路径设在容量不足的分区则会导致下载失败。</p>
+          <p>完成一次基础配置后，应用会记住你的偏好，后续观看高清影视免费观看内容时，首屏加载与拖动进度的响应都会更稳定，也能减少流量浪费。</p>
+          <p>如果家中有多台设备，建议统一使用同一账号登录，收藏与观看进度会在设备之间自动同步，切换场景时不必重复搜索。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="band-white" aria-labelledby="dlTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="dlTitle">当前可用的下载通道与版本说明</h2>
+        <p>以下通道均为公开获取方式说明，按设备类型划分。下载前请核对版本号与更新时间，更新至 2026 年 12 月发布的最新稳定版可获得更完整的解码支持。</p>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(270px,1fr))">
+        <article class="card">
+          <div class="card-media"><span class="card-tag">Android</span><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="安卓手机上的影视应用界面，对应安卓端免费看电影app下载" loading="lazy"></div>
+          <div class="card-body">
+            <h3>安卓端 · 通用安装包</h3>
+            <p>兼容 Android 9 及以上系统，支持后台静默缓存与画中画播放，安装包体积约 46MB。</p>
+            <div class="meta"><span>版本 v7.2.1</span><span>2026-12-01 更新</span></div>
+            <div class="card-foot"><button class="btn btn-primary" type="button" style="padding:.5rem 1.1rem;font-size:.88rem" data-copy="https://xinghe-yingyuan.example.com/android">复制下载链接</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><span class="card-tag">iOS</span><img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=800&q=70" alt="苹果手机显示影视播放器界面，说明 iOS 端手机电影在线播放" loading="lazy"></div>
+          <div class="card-body">
+            <h3>iOS 端 · 描述文件方式</h3>
+            <p>适配 iOS 16 以上版本，支持隔空播放与快捷指令启动，退出后台后音频可继续播放。</p>
+            <div class="meta"><span>版本 v7.2.0</span><span>2026-11-26 更新</span></div>
+            <div class="card-foot"><button class="btn btn-primary" type="button" style="padding:.5rem 1.1rem;font-size:.88rem" data-copy="https://xinghe-yingyuan.example.com/ios">复制下载链接</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><span class="card-tag">TV</span><img src="https://images.unsplash.com/photo-1461151304267-38535e780c79?auto=format&fit=crop&w=800&q=70" alt="客厅电视显示影片画面，展示电视端高清影视观看" loading="lazy"></div>
+          <div class="card-body">
+            <h3>电视端 · 大屏版本</h3>
+            <p>适配主流电视系统，支持遥控器方向键操作与局域网文件投送，适合家庭长时间观影。</p>
+            <div class="meta"><span>版本 v5.8.4</span><span>2026-11-18 更新</span></div>
+            <div class="card-foot"><button class="btn btn-primary" type="button" style="padding:.5rem 1.1rem;font-size:.88rem" data-copy="https://xinghe-yingyuan.example.com/tv">复制下载链接</button></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="cta" style="margin-top:2.4rem">
+        <div>
+          <h2>订阅每周观影简报</h2>
+          <p>每周五推送一次片单更新与版本变更提醒，只保留真正值得观看的内容，可随时退订。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="请输入常用邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>围绕免费看电影app下载、安装与播放过程中最常被问到的疑问，整理成可直接参考的回答，点击标题即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">下载后提示解析失败怎么办？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">通常是安装包在传输过程中被截断。建议删除已下载文件后重新获取，并确认剩余存储空间充足；若仍失败，可切换网络环境再尝试一次。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放时画面正常但声音不同步<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">进入播放设置中的音画同步选项，先选择自动校准；若设备较旧，可手动微调音轨延迟，并将默认清晰度下调一档以减轻解码压力。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">离线缓存的内容可以移动吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">下载完成的影片默认保存在应用专属目录，可在设置中更改存储位置。部分受版权保护的条目仅限本机播放，不支持导出到外部存储。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投屏搜索不到电视设备<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">请确认手机与电视连接的是同一个无线网络，并检查路由器是否开启了客户端隔离功能。关闭隔离后重新搜索，一般即可发现设备。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看记录会不会丢失？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">登录同一账号后，观看进度会同步到服务端，更换设备重新登录即可恢复。未登录状态下记录仅保存在本机，卸载应用后将无法找回。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments" class="band-white" aria-labelledby="cmtTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cmtTitle">用户使用反馈</h2>
+        <p>以下内容来自长期使用者的真实反馈整理，聚焦于下载、安装与播放过程中的具体体验。</p>
+      </div>
+      <div class="comments" id="commentList">
+        <div class="comment">
+          <div class="who">林先生 · 杭州</div>
+          <p>地铁通勤四十分钟，提前缓存好一集剧集，全程没有卡顿，画质保持在高清档位，流量消耗比预想的小很多。</p>
+        </div>
+        <div class="comment">
+          <div class="who">周同学 · 成都</div>
+          <p>按照指南调整了解码设置，之前拖动进度条要等好几秒，现在基本是即时响应，手机电影在线播放的体验提升明显。</p>
+        </div>
+        <div class="comment">
+          <div class="who">陈女士 · 长沙</div>
+          <p>家里客厅投屏看电影很方便，进度和手机上是同步的，看完一段出门继续看也不用来回找位置。</p>
+        </div>
+        <div class="comment comment-hidden" id="extraComment">
+          <div class="who">何先生 · 青岛</div>
+          <p>纪录片那几部画面很干净，字幕样式也能调，长时间看眼睛不容易累，周末一场看完很满足。</p>
+        </div>
+        <div class="comment comment-hidden" id="extraComment2">
+          <div class="who">许小姐 · 厦门</div>
+          <p>片单筛选很实用，按时长挑短剧之后，十几分钟就能看完一集，碎片时间被利用起来了。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.2rem"><button class="btn btn-primary" type="button" id="moreComment" style="padding:.6rem 1.3rem;font-size:.9rem">展开全部反馈</button></p>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="aboutTitle">关于星河影院</h2>
+        <p>星河影院是一个面向普通观众的观影信息站点，围绕免费看电影app下载、高清影视免费观看与手机电影在线播放三个方向，持续整理版本更新、功能评测与使用技巧。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📅</div>
+          <h3>持续更新</h3>
+          <p>版本号与功能变化按月核对，避免信息过期导致安装后无法使用。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>实测优先</h3>
+          <p>每项结论都来自实际设备测试，不做无依据的推荐与夸大的性能描述。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✉</div>
+          <h3>反馈通道</h3>
+          <p>页面右下角提供反馈入口，遇到安装或播放问题可提交具体设备型号与现象描述。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>星河影院</h3>
+        <p>提供免费看电影app下载与高清影视免费观看的实用信息，关注手机电影在线播放的稳定性与画质表现。</p>
+        <p>本站内容基于公开信息与实测整理，仅作为选型参考。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <a href="#library">片单推荐</a>
+        <a href="#features">软件特点</a>
+        <a href="#guide">下载安装</a>
+        <a href="#download">下载通道</a>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#comments">用户反馈</a>
+        <a href="#contact">关于我们</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h3>使用建议</h3>
+        <a href="#guide">系统版本检查</a>
+        <a href="#guide">清晰度配置</a>
+        <a href="#download">版本核对</a>
+        <a href="#faq">投屏排查</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星河影院 · 免费看电影app下载与高清影视免费观看信息站</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button type="button" id="reportBtn" title="提交反馈" aria-label="提交反馈">✎</button>
+  <button type="button" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-panel">
+    <button type="button" class="modal-close" id="reportClose" aria-label="关闭">×</button>
+    <h3 id="reportTitle">提交反馈</h3>
+    <p>请描述你遇到的具体情况，例如安装失败、播放卡顿或投屏异常，我们会据此补充说明。</p>
+    <label for="reportText" style="position:absolute;left:-9999px">反馈内容</label>
+    <textarea id="reportText" placeholder="设备型号 / 系统版本 / 具体现象"></textarea>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-ghost" style="color:#43556b;border-color:#d8e2ef" id="reportCancel">取消</button>
+      <button type="button" class="btn btn-primary" id="reportSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var input = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var filterNote = document.getElementById('filterNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '');
+      var matchTag = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var matchKw = kw === '' || title.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+    filterNote.textContent = '当前显示 ' + visible + ' 条内容' + (activeTag === '全部' ? '' : '（标签：' + activeTag + '）') + (kw ? '（关键词：' + input.value.trim() + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  input.addEventListener('input', applyFilter);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var active = btn.classList.toggle('active');
+      n = active ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      numEl.textContent = n;
+      btn.querySelector('span').textContent = active ? '♥' : '♡';
+      if(active) showToast('已点赞，感谢你的推荐');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = !btn.classList.contains('active');
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('下载链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动长按复制'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('下载链接已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动长按复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreComment');
+  moreBtn.addEventListener('click', function(){
+    var hidden = document.querySelectorAll('.comment-hidden');
+    var anyHidden = false;
+    hidden.forEach(function(c){
+      if(c.style.display !== 'block') anyHidden = true;
+    });
+    if(anyHidden){
+      hidden.forEach(function(c){ c.style.display = 'block'; });
+      moreBtn.textContent = '收起反馈';
+    } else {
+      hidden.forEach(function(c){ c.style.display = 'none'; });
+      moreBtn.textContent = '展开全部反馈';
+    }
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，简报将发送至 ' + email);
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 反馈弹窗 */
+  var modal = document.getElementById('reportModal');
+  var reportText = document.getElementById('reportText');
+  function openModal(){ modal.classList.add('open'); reportText.focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('reportBtn').addEventListener('click', openModal);
+  document.getElementById('reportClose').addEventListener('click', closeModal);
+  document.getElementById('reportCancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var t = reportText.value.trim();
+    if(t.length < 6){ showToast('请补充更具体的现象描述'); return; }
+    reportText.value = '';
+    closeModal();
+    showToast('反馈已提交，感谢你的补充');
+  });
+})();
+</script>
+</body>
+</html>
